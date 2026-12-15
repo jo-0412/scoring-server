@@ -1,0 +1,12 @@
+lightgbm==4.6.0
+scikit-learn>=1.5
+pandas>=2.2
+pyarrow>=16
+numpy>=1.26
+pyyaml>=6
+joblib>=1.4
+requests>=2.32
+fastapi>=0.115
+uvicorn>=0.30
+shap>=0.46        # 보고서용 요약 그림에만 사용(점수 계산은 LightGBM 내장 SHAP)
+matplotlib>=3.8
